@@ -1,6 +1,6 @@
 ## Hi, I'm Gourav 👋
 
-**Software Engineer at [Travvir](https://travvir.com/)**, an AI spatial-tech & proptech startup (Dec 2022 – present, intern to engineer).
+**Software Engineer at [Travvir](https://travvir.com/)**, an AI spatial-tech & proptech startup. 4 years of experience (Dec 2022 - present).
 I build fast, real-time web products end to end: **Vue 3 / Nuxt 3 + TypeScript** on the frontend and **Node.js / Express / MongoDB** on the backend. Currently building with **React / Next.js** too.
 
 ### What I've built at work
