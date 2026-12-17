@@ -1,7 +1,7 @@
 ## Hi, I'm Gourav 👋
 
-**Frontend Developer at [Travvir](https://travvir.com/)** — an AI spatial-tech & proptech startup.
-I build fast, real-time web products with **Vue 3 / Nuxt 3** (4 years in production) and React / Next.js.
+**Software Engineer at [Travvir](https://travvir.com/)** — an AI spatial-tech & proptech startup.
+I build fast, real-time web products with ** React / Next.js / Vue 3 / Nuxt 3 ** (4 years in production).
 
 ### What I've built at work
 - **eVisits** — real-time, multi-user virtual tours with presenter-led sessions; 50+ concurrent users, sub-100ms state sync over WebSockets. [Live](https://travvir.com/conference/7QSbpO)
