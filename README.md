@@ -1,7 +1,7 @@
 ## Hi, I'm Gourav 👋
 
 **Frontend Developer at [Travvir](https://travvir.com/)** — an AI spatial-tech & proptech startup.
-I build fast, real-time web products with **Vue 3 / Nuxt 3** (3+ years in production) and React / Next.js.
+I build fast, real-time web products with **Vue 3 / Nuxt 3** (4 years in production) and React / Next.js.
 
 ### What I've built at work
 - **eVisits** — real-time, multi-user virtual tours with presenter-led sessions; 50+ concurrent users, sub-100ms state sync over WebSockets. [Live](https://travvir.com/conference/7QSbpO)
@@ -14,7 +14,7 @@ I build fast, real-time web products with **Vue 3 / Nuxt 3** (3+ years in produc
 ### Featured projects
 | Project | What it is | Stack |
 |---|---|---|
-| [DevNotes](https://devnotes-nuxt.vercel.app/) | DevNotes is a developer blog and tools directory built to prove its own advice: statically generated, measured with Lighthouse. | Nuxt 3, Nuxt@contet, pagespeed-insight|
+| [DevNotes](https://devnotes-nuxt.vercel.app/) | DevNotes is a developer blog and tools directory built to prove its own advice: statically generated, measured with Lighthouse. | Nuxt 3, Nuxt@content, pagespeed-insight|
 | [Quiz Mania](https://multiplayer-quiz-mania.vercel.app/) | Real-time multiplayer trivia with live leaderboards | Vue 3, WebSocket, Node.js |
 | [Crypto-Sight](https://crypto-sight-kohl.vercel.app/) | Crypto portfolio tracker with live market data | Vue 3, Chart.js, CoinGecko API |
 
